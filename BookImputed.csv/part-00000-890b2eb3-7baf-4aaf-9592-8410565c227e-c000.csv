@@ -1,0 +1,9 @@
+Name,Age,Experiance,Salary,Age_imputed,Experiance_imputed,Salary_imputed
+Jayesh,20,4,1800000,20,4,1800000
+Saundarya,21,6,1900000,21,6,1900000
+Tiya,20,2,1200000,20,2,1200000
+Saarim,19,3,1000000,19,3,1000000
+Mayank,21,,,21,4,1200000
+Payal,21,,800000,21,4,800000
+Rishit,,,,20,4,1200000
+,,12,30000000,20,12,30000000
